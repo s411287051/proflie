@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>個人作品集 | 機器視覺與控制系統</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Background Elements -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+
+    <nav class="navbar">
+        <div class="logo">Portfolio<span class="dot">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero">首頁</a></li>
+            <li><a href="#about">關於我</a></li>
+            <li><a href="#skills">專業技能</a></li>
+            <li><a href="#projects">專案作品</a></li>
+            <li><a href="#contact">聯絡</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero reveal">
+        <div class="hero-content">
+            <div class="badge">歡迎來到我的主頁</div>
+            <h1 class="glitch-text">你好，我是 <span class="highlight text-gradient">[羅詠倫]</span></h1>
+            <p class="subtitle">專注於<span class="text-gradient" style="font-weight:600;">機器視覺
+                    (AOI)</span>、控制系統與生醫訊號處理的工程學生。</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary">
+                    <span>查看作品</span> <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn secondary">聯絡我</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="tech-graphic">
+                <div class="lens"></div>
+                <div class="scan-line"></div>
+                <div class="signal-waves">
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about reveal">
+        <h2 class="section-title">關於我 <span class="line"></span></h2>
+        <div class="about-container">
+            <div class="about-text">
+                <p>目前就讀於台灣的大學，主要研究領域涵蓋工業自動化光學檢測與生醫訊號處理。</p>
+                <p>熟悉使用 Python (OpenCV, MediaPipe) 進行電腦視覺任務，包含開發基於 YOLO 的 PCB 缺孔檢測系統，以及利用臉部影片提取 rPPG
+                    訊號分析心流特徵。同時，也具備機電系統數學建模的基礎。</p>
+            </div>
+            <div class="about-stats">
+                <div class="stat-box">
+                    <h3>2+</h3>
+                    <p>專業領域</p>
+                </div>
+                <div class="stat-box">
+                    <h3>3+</h3>
+                    <p>實作專案</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills reveal">
+        <h2 class="section-title">專業技能 <span class="line"></span></h2>
+        <!-- 技能卡片將由 JS 動態生成 -->
+        <div class="skills-container" id="skills-container"></div>
+    </section>
+
+    <section id="projects" class="projects reveal">
+        <h2 class="section-title">專案作品 <span class="line"></span></h2>
+        <!-- 專案卡片將由 JS 動態生成 -->
+        <div class="projects-container" id="projects-container"></div>
+    </section>
+
+    <section id="contact" class="contact reveal">
+        <div class="contact-box">
+            <h2>準備好開始合作了嗎？</h2>
+            <p>如果您對我的專案感興趣，或有任何合作機會，隨時歡迎聯絡我。</p>
+            <div class="contact-links">
+                <a href="mailto:your.email@example.com" class="social-btn"><i class="fas fa-envelope"></i> Email</a>
+                <a href="https://github.com/yourusername" target="_blank" class="social-btn"><i
+                        class="fab fa-github"></i> GitHub</a>
+                <a href="https://linkedin.com/in/yourusername" target="_blank" class="social-btn"><i
+                        class="fab fa-linkedin"></i> LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 [你的名字]. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
